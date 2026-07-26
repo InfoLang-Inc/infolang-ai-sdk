@@ -50,8 +50,6 @@ export interface InfolangMemoryOptions {
   namespace?: string;
   /** Max chunks to recall and inject. Default `5`. */
   topK?: number;
-  /** Optional structured filters forwarded to `recall`. */
-  filters?: Record<string, unknown>;
   /** Recall + inject context before generation. Default `true`. */
   recall?: boolean;
   /** Remember the exchange after generation. Default `true`. */
@@ -85,7 +83,6 @@ export function infolangMemoryMiddleware(
     client,
     namespace,
     topK = 5,
-    filters,
     recall = true,
     remember = true,
     source = "ai-sdk",
@@ -122,7 +119,7 @@ export function infolangMemoryMiddleware(
       const query = extractUserQuery(params.prompt);
       if (!query) return params;
       try {
-        const result = await client.recall(query, { namespace, topK, filters });
+        const result = await client.recall(query, { namespace, topK });
         const chunks =
           typeof minScore === "number"
             ? result.chunks.filter((chunk) => (chunk.score ?? 0) >= minScore)

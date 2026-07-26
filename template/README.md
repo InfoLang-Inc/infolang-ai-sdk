@@ -56,4 +56,4 @@ Open http://localhost:3000, tell the bot a fact about yourself, reload the page
 (or return the next day), and ask it back.
 
 > Verified against `ai@^7`, `@ai-sdk/react@^4`, `@ai-sdk/openai@^4`,
-> `next@^16`, and `@infolang/sdk@^0.2`.
+> `next@^16`, and `@infolang/sdk@^0.3`.

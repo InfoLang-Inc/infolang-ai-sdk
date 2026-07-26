@@ -19,7 +19,7 @@ decide when to read and write.
 npm install @infolang/ai-sdk @infolang/sdk ai
 ```
 
-`ai` (`>=5 <8`) and `@infolang/sdk` (`^0.2`) are peer dependencies. Verified
+`ai` (`>=5 <8`) and `@infolang/sdk` (`^0.3`) are peer dependencies. Verified
 against `ai@7` (the `LanguageModelMiddleware` / provider spec `v4` surface).
 
 ## Quickstart — middleware
@@ -82,7 +82,6 @@ await generateText({
 | `client`        | —          | InfoLang client (or any `MemoryClient`).            |
 | `namespace`     | client's   | Memory bank to read/write (e.g. a user id).         |
 | `topK`          | `5`        | Max chunks to recall and inject.                    |
-| `filters`       | —          | Structured filters forwarded to `recall`.           |
 | `recall`        | `true`     | Recall + inject context before generation.          |
 | `remember`      | `true`     | Remember the exchange after generation.             |
 | `source`        | `"ai-sdk"` | `source` tag on remembered exchanges.               |
