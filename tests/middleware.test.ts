@@ -29,7 +29,6 @@ describe("transformParams (recall + inject)", () => {
     const transformParams = transformParamsOf(client, {
       namespace: "user-1",
       topK: 3,
-      filters: { kind: "fact" },
     });
 
     const out = await transformParams({
@@ -41,7 +40,7 @@ describe("transformParams (recall + inject)", () => {
     expect(client.recallCalls).toHaveLength(1);
     expect(client.recallCalls[0]).toEqual({
       query: "what is my name?",
-      options: { namespace: "user-1", topK: 3, filters: { kind: "fact" } },
+      options: { namespace: "user-1", topK: 3 },
     });
     const first = required(out.prompt[0], "system message");
     expect(first.role).toBe("system");

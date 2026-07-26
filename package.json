@@ -1,7 +1,7 @@
 {
   "name": "@infolang/ai-sdk",
   "version": "0.1.0",
-  "description": "InfoLang semantic memory for the Vercel AI SDK — a LanguageModelMiddleware that recalls context before generation and remembers the exchange after, plus memory tools.",
+  "description": "InfoLang semantic memory for the Vercel AI SDK \u2014 a LanguageModelMiddleware that recalls context before generation and remembers the exchange after, plus memory tools.",
   "license": "Apache-2.0",
   "publishConfig": {
     "access": "public"
@@ -55,12 +55,12 @@
     "test:live": "INFOLANG_LIVE=1 vitest run"
   },
   "peerDependencies": {
-    "@infolang/sdk": "^0.2",
+    "@infolang/sdk": "^0.3.0",
     "ai": ">=5 <8"
   },
   "devDependencies": {
     "@eslint/js": "^9.0.0",
-    "@infolang/sdk": "^0.2.1",
+    "@infolang/sdk": "^0.3.0",
     "@types/node": "^22.0.0",
     "@vitest/coverage-v8": "^2.1.0",
     "ai": "^7.0.0",
